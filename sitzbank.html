@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arbeitsschritte Sitzbank - Technische Anleitung</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+            border-bottom: 3px solid #2c3e50;
+            padding-bottom: 10px;
+        }
+        .arbeitsschritt {
+            background: white;
+            margin: 30px 0;
+            padding: 20px;
+            border-left: 5px solid #2c3e50;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .arbeitsschritt h2 {
+            color: #2c3e50;
+            margin-top: 0;
+        }
+        .schritt-inhalt {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            align-items: start;
+        }
+        .text-teil {
+            color: #555;
+            line-height: 1.6;
+        }
+        .text-teil ul {
+            margin: 10px 0;
+            padding-left: 20px;
+        }
+        .text-teil li {
+            margin: 8px 0;
+        }
+        .skizze {
+            background: #fafafa;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        svg {
+            max-width: 100%;
+            height: auto;
+        }
+        @media (max-width: 900px) {
+            .schritt-inhalt {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<h1>Arbeitsschritte Sitzbank mit geneigten Füßen (Maßstab 1:10)</h1>
+
+<!-- SCHRITT 1 -->
+<div class="arbeitsschritt">
+    <h2>Arbeitsschritt 1: Zuschnitt der Füße (44 × 95 mm)</h2>
+    <div class="schritt-inhalt">
+        <div class="text-teil">
+            <h3>Schritt 1a – Winkelschnitte an den Füßen</h3>
+            <ul>
+                <li>Alle vier Füße auf einer Seite mit einem Winkel von 20° absägen</li>
+                <li>Anschlag an der Säge präzise einstellen und justieren</li>
+                <li>Nach dem ersten Windelschnitt den zweiten Winkel an jedem Fuß korrekt positionieren</li>
+                <li>Alle vier Füße absägen – Resultat: identische Füße mit zwei angewinkelten Seiten</li>
+                <li><strong>Neigung nach innen:</strong> Beide Winkel verlaufen zur Mittellinie des Möbels</li>
+            </ul>
+        </div>
+        <div class="skizze">
+            <svg width="280" height="320" viewBox="0 0 280 320">
+                <!-- Titel -->
+                <text x="140" y="20" font-size="14" font-weight="bold" text-anchor="middle" fill="#2c3e50">Fuß-Zuschnitt (Draufsicht)</text>
+                
+                <!-- Fuß Querschnitt links -->
+                <g id="fuss-links">
+                    <text x="40" y="50" font-size="11" font-weight="bold" fill="#333">Fuß 1</text>
+                    <rect x="20" y="60" width="44" height="95" fill="none" stroke="#2c3e50" stroke-width="2"/>
+                    <text x="42" y="120" font-size="10" text-anchor="middle" fill="#555">44</text>
+                    <text x="8" y="110" font-size="10" fill="#555">95</text>
+                    
+                    <!-- Winkelmarkierungen -->
+                    <line x1="20" y1="60" x2="35" y2="60" stroke="#e74c3c" stroke-width="2"/>
+                    <text x="27" y="50" font-size="9" fill="#e74c3c">20°</text>
+                    <line x1="20" y1="155" x2="35" y2="155" stroke="#e74c3c" stroke-width="2"/>
+                    <text x="27" y="170" font-size="9" fill="#e74c3c">20°</text>
+                </g>
+                
+                <!-- Fuß Querschnitt rechts -->
+                <g id="fuss-rechts">
+                    <text x="180" y="50" font-size="11" font-weight="bold" fill="#333">Fuß 2-4</text>
+                    <rect x="160" y="60" width="44" height="95" fill="none" stroke="#2c3e50" stroke-width="2"/>
+                    <text x="182" y="120" font-size="10" text-anchor="middle" fill="#555">44</text>
+                    <text x="148" y="110" font-size="10" fill="#555">95</text>
+                    
+                    <!-- Winkelmarkierungen -->
+                    <line x1="160" y1="60" x2="175" y2="60" stroke="#e74c3c" stroke-width="2"/>
+                    <text x="167" y="50" font-size="9" fill="#e74c3c">20°</text>
+                    <line x1="160" y1="155" x2="175" y2="155" stroke="#e74c3c" stroke-width="2"/>
+                    <text x="167" y="170" font-size="9" fill="#e74c3c">20°</text>
+                </g>
+                
+                <!-- Zusammenbau Draufsicht -->
+                <text x="140" y="220" font-size="11" font-weight="bold" text-anchor="middle" fill="#333">Sitzbank von oben (vier Füße mit Neigung nach innen)</text>
+                <polygon points="80,240 200,240 210,290 70,290" fill="none" stroke="#3498db" stroke-width="2" stroke-dasharray="5,5"/>
+                <line x1="85" y1="245" x2="85" y2="285" stroke="#e74c3c" stroke-width="2"/>
+                <line x1="195" y1="245" x2="195" y2="285" stroke="#e74c3c" stroke-width="2"/>
+                <line x1="75" y1="250" x2="75" y2="280" stroke="#e74c3c" stroke-width="2"/>
+                <line x1="205" y1="250" x2="205" y2="280" stroke="#e74c3c" stroke-width="2"/>
+                <text x="50" y="310" font-size="9" fill="#555">→ Neigung nach innen (20°)</text>
+            </svg>
+        </div>
+    </div>
+</div>
+
+<!-- SCHRITT 2 -->
+<div class="arbeitsschritt">
+    <h2>Arbeitsschritt 2: Zuschnitt des Sitzbretts (900 mm)</h2>
+    <div class="schritt-inhalt">
+        <div class="text-teil">
+            <h3>Sitzbrett ablängen</h3>
+            <ul>
+                <li>Sitzbrett auf die gewünschte Länge von <strong>900 mm</strong> ablängen</li>
+                <li>Sägeschnitt exakt und senkrecht durchführen</li>
+                <li>Beide Kanten gerade und plan (kein Verwölben)</li>
+                <li>Oberfläche eben und glatt</li>
+            </ul>
+        </div>
+        <div class="skizze">
+            <svg width="280" height="280" viewBox="0 0 280 280">
+                <!-- Titel -->
+                <text x="140" y="20" font-size="14" font-weight="bold" text-anchor="middle" fill="#2c3e50">Sitzbrett Zuschnitt</text>
+                
+                <!-- Sitzbrett (Maßstab 1:10 = 900mm → 90mm dargestellt) -->
+                <rect x="20" y="60" width="240" height="60" fill="#d4a574" stroke="#2c3e50" stroke-width="2"/>
+                
+                <!-- Maßangaben -->
+                <line x1="20" y1="140" x2="260" y2="140" stroke="#333" stroke-width="1" stroke-dasharray="2,2"/>
+                <line x1="20" y1="135" x2="20" y2="145" stroke="#333" stroke-width="1"/>
+                <line x1="260" y1="135" x2="260" y2="145" stroke="#333" stroke-width="1"/>
+                <text x="140" y="160" font-size="12" font-weight="bold" text-anchor="middle" fill="#333">900 mm (Maßstab 1:10)</text>
+                
+                <!-- Querschnitt -->
+                <text x="140" y="200" font-size="11" font-weight="bold" text-anchor="middle" fill="#333">Querschnitt</text>
+                <rect x="100" y="210" width="80" height="30" fill="#d4a574" stroke="#2c3e50" stroke-width="2"/>
+                <text x="140" y="235" font-size="10" text-anchor="middle" fill="#555">Dicke</text>
+                
+                <!-- Qualitätsprüfung -->
+                <g id="qualitaet">
+                    <text x="20" y="270" font-size="10" fill="#27ae60" font-weight="bold">✓ Eben und plan</text>
+                    <text x="140" y="270" font-size="10" fill="#27ae60" font-weight="bold">✓ Kanten gerade</text>
+                </g>
+            </svg>
+        </div>
+    </div>
+</div>
+
+<!-- SCHRITT 3 -->
+<div class="arbeitsschritt">
+    <h2>Arbeitsschritt 3: Fräsen der Ausnehmungen im Sitzbrett</h2>
+    <div class="schritt-inhalt">
+        <div class="text-teil">
+            <h3>Ausnehmungen für die Füße</h3>
+            <ul>
+                <li>Vier Ausnehmungen in das Sitzbrett fräsen zur Aufnahme der Füße</li>
+                <li>Ausnehmungen nach Zeichnungsmaß positionieren (Abstände von den Kanten beachten)</li>
+                <li>Frästiefe und Breite exakt nach Vorgabe (44 × 95 mm Fußquerschnitt)</li>
+                <li>Alle vier Ausnehmungen identisch positionieren – Symmetrie kontrollieren</li>
+                <li>Ausnehmungen müssen saubere, senkrechte Kanten haben</li>
+            </ul>
+        </div>
+        <div class="skizze">
+            <svg width="280" height="320" viewBox="0 0 280 320">
+                <!-- Titel -->
+                <text x="140" y="20" font-size="14" font-weight="bold" text-anchor="middle" fill="#2c3e50">Ausnehmungen im Sitzbrett (Draufsicht)</text>
+                
+                <!-- Sitzbrett -->
+                <rect x="30" y="50" width="220" height="50" fill="#d4a574" stroke="#2c3e50" stroke-width="2"/>
+                
+                <!-- Ausnehmungen (vier Rechtecke) -->
+                <!-- Vorne links -->
+                <rect x="50" y="60" width="20" height="30" fill="#e74c3c" stroke="#2c3e50" stroke-width="1"/>
+                <text x="60" y="82" font-size="8" text-anchor="middle" fill="white" font-weight="bold">44</text>
+                
+                <!-- Vorne rechts -->
+                <rect x="210" y="60" width="20" height="30" fill="#e74c3c" stroke="#2c3e50" stroke-width="1"/>
+                
+                <!-- Hinten links -->
+                <rect x="50" y="60" width="20" height="30" fill="#e74c3c" stroke="#2c3e50" stroke-width="1" opacity="0.7"/>
+                
+                <!-- Hinten rechts -->
+                <rect x="210" y="60" width="20" height="30" fill="#e74c3c" stroke="#2c3e50" stroke-width="1" opacity="0.7"/>
+                
+                <!-- Maßlinien -->
+                <line x1="30" y1="120" x2="250" y2="120" stroke="#333" stroke-width="1" stroke-dasharray="2,2"/>
+                <text x="140" y="138" font-size="11" font-weight="bold" text-anchor="middle" fill="#333">900 mm</text>
+                
+                <!-- Abstandsangaben -->
+                <line x1="30" y1="105" x2="50" y2="105" stroke="#2c3e50" stroke-width="1"/>
+                <text x="40" y="118" font-size="9" text-anchor="middle" fill="#333">ca. 80</text>
+                
+                <line x1="210" y1="105" x2="250" y2="105" stroke="#2c3e50" stroke-width="1"/>
+                <text x="230" y="118" font-size="9" text-anchor="middle" fill="#333">ca. 80</text>
+                
+                <!-- Querschnitt -->
+                <text x="140" y="170" font-size="11" font-weight="bold" text-anchor="middle" fill="#333">Querschnitt (Schnitt A-A)</text>
+                
+                <!-- Querschnitt zeichnen -->
+                <rect x="50" y="185" width="180" height="60" fill="#d4a574" stroke="#2c3e50" stroke-width="2"/>
+                
+                <!-- Ausnehmungstiefe -->
+                <rect x="70" y="185" width="30" height="20" fill="#e74c3c" stroke="#2c3e50" stroke-width="1"/>
+                <rect x="180" y="185" width="30" height="20" fill="#e74c3c" stroke="#2c3e50" stroke-width="1"/>
+                
+                <!-- Tiefenangabe -->
+                <line x1="40" y1="185" x2="40" y2="205" stroke="#333" stroke-width="1"/>
+                <line x1="35" y1="185" x2="45" y2="185" stroke="#333" stroke-width="1"/>
+                <line x1="35" y1="205" x2="45" y2="205" stroke="#333" stroke-width="1"/>
+                <text x="25" y="198" font-size="9" fill="#333">Tiefe</text>
+                
+                <!-- Breite -->
+                <line x1="70" y1="215" x2="100" y2="215" stroke="#333" stroke-width="1"/>
+                <line x1="70" y1="210" x2="70" y2="220" stroke="#333" stroke-width="1"/>
+                <line x1="100" y1="210" x2="100" y2="220" stroke="#333" stroke-width="1"/>
+                <text x="85" y="235" font-size="9" text-anchor="middle" fill="#333">44 mm</text>
+                
+                <!-- Hinweis -->
+                <text x="140" y="290" font-size="9" text-anchor="middle" fill="#27ae60" font-weight="bold">✓ Alle Ausnehmungen identisch</text>
+                <text x="140" y="305" font-size="9" text-anchor="middle" fill="#27ae60" font-weight="bold">✓ Saubere, senkrechte Kanten</text>
+            </svg>
+        </div>
+    </div>
+</div>
+
+<!-- SCHRITT 4 -->
+<div class="arbeitsschritt">
+    <h2>Arbeitsschritt 4: Fräsen der Nuten an den Füßen</h2>
+    <div class="schritt-inhalt">
+        <div class="text-teil">
+            <h3>Nuten für das untere Brett</h3>
+            <ul>
+                <li>An allen vier Füßen eine Nut fräsen zur Aufnahme des unteren Bretts</li>
+                <li>Nutposition, -breite und -tiefe exakt nach Zeichnungsmaß ausführen</li>
+                <li>Alle Nuten müssen auf gleicher Höhe liegen – Messung und Markierung kontrollieren</li>
+                <li>Nuten müssen parallel zur Längskante des Fußes verlaufen</li>
+                <li>Nuttiefe muss ausreichen, um das untere Brett stabil zu halten</li>
+            </ul>
+        </div>
+        <div class="skizze">
+            <svg width="280" height="320" viewBox="0 0 280 320">
+                <!-- Titel -->
+                <text x="140" y="20" font-size="14" font-weight="bold" text-anchor="middle" fill="#2c3e50">Nuten an den Füßen</text>
+                
+                <!-- Fuß Vorderansicht -->
+                <text x="70" y="50" font-size="11" font-weight="bold" fill="#333">Fuß-Vorderansicht</text>
+                <rect x="30" y="60" width="30" height="100" fill="#8b6f47" stroke="#2c3e50" stroke-width="2"/>
+                
+                <!-- Nut im Fuß -->
+                <rect x="35" y="85" width="20" height="8" fill="#e74c3c" stroke="#2c3e50" stroke-width="1"/>
+                
+                <!-- Maßangaben -->
+                <line x1="15" y1="60" x2="15" y2="160" stroke="#333" stroke-width="1"/>
+                <line x1="10" y1="60" x2="20" y2="60" stroke="#333" stroke-width="1"/>
+                <line x1="10" y1="160" x2="20" y2="160" stroke="#333" stroke-width="1"/>
+                <text x="8" y="115" font-size="9" text-anchor="end" fill="#333">95</text>
+                
+                <!-- Höhenangabe Nut -->
+                <line x1="65" y1="80" x2="65" y2="95" stroke="#e74c3c" stroke-width="1"/>
+                <line x1="60" y1="80" x2="70" y2="80" stroke="#e74c3c" stroke-width="1"/>
+                <line x1="60" y1="95" x2="70" y2="95" stroke="#e74c3c" stroke-width="1"/>
+                <text x="75" y="90" font-size="9" fill="#e74c3c">h</text>
+                
+                <!-- Nutbreite -->
+                <line x1="35" y1="100" x2="55" y2="100" stroke="#333" stroke-width="1" stroke-dasharray="2,2"/>
+                <text x="45" y="115" font-size="9" text-anchor="middle" fill="#333">Nutbreite</text>
+                
+                <!-- Fuß Querschnitt -->
+                <text x="200" y="50" font-size="11" font-weight="bold" fill="#333">Querschnitt</text>
+                <rect x="170" y="60" width="60" height="100" fill="#8b6f47" stroke="#2c3e50" stroke-width="2"/>
+                
+                <!-- Nut im Querschnitt -->
+                <polygon points="190,85 210,85 210,93 190,93" fill="#e74c3c" stroke="#2c3e50" stroke-width="1"/>
+                
+                <!-- Breite des Fußes -->
+                <line x1="170" y1="120" x2="230" y2="120" stroke="#333" stroke-width="1"/>
+                <line x1="170" y1="115" x2="170" y2="125" stroke="#333" stroke-width="1"/>
+                <line x1="230" y1="115" x2="230" y2="125" stroke="#333" stroke-width="1"/>
+                <text x="200" y="140" font-size="9" text-anchor="middle" fill="#333">44 mm</text>
+                
+                <!-- Alle vier Füße mit Nut -->
+                <text x="140" y="190" font-size="11" font-weight="bold" text-anchor="middle" fill="#333">Vier identische Füße mit Nuten</text>
+                
+                <g id="vier-fuesse">
+                    <!-- Fuß 1 -->
+                    <rect x="20" y="210" width="15" height="40" fill="#8b6f47" stroke="#2c3e50" stroke-width="1"/>
+                    <rect x="23" y="220" width="9" height="3" fill="#e74c3c" stroke="#2c3e50" stroke-width="0.5"/>
+                    <text x="27" y="260" font-size="8" text-anchor="middle" fill="#333">1</text>
+                    
+                    <!-- Fuß 2 -->
+                    <rect x="65" y="210" width="15" height="40" fill="#8b6f47" stroke="#2c3e50" stroke-width="1"/>
+                    <rect x="68" y="220" width="9" height="3" fill="#e74c3c" stroke="#2c3e50" stroke-width="0.5"/>
+                    <text x="72" y="260" font-size="8" text-anchor="middle" fill="#333">2</text>
+                    
+                    <!-- Fuß 3 -->
+                    <rect x="110" y="210" width="15" height="40" fill="#8b6f47" stroke="#2c3e50" stroke-width="1"/>
+                    <rect x="113" y="220" width="9" height="3" fill="#e74c3c" stroke="#2c3e50" stroke-width="0.5"/>
+                    <text x="117" y="260" font-size="8" text-anchor="middle" fill="#333">3</text>
+                    
+                    <!-- Fuß 4 -->
+                    <rect x="155" y="210" width="15" height="40" fill="#8b6f47" stroke="#2c3e50" stroke-width="1"/>
+                    <rect x="158" y="220" width="9" height="3" fill="#e74c3c" stroke="#2c3e50" stroke-width="0.5"/>
+                    <text x="162" y="260" font-size="8" text-anchor="middle" fill="#333">4</text>
+                </g>
+                
+                <!-- Hinweis -->
+                <text x="140" y="290" font-size="9" text-anchor="middle" fill="#27ae60" font-weight="bold">✓ Alle Nuten auf gleicher Höhe</text>
+                <text x="140" y="305" font-size="9" text-anchor="middle" fill="#27ae60" font-weight="bold">✓ Parallel zur Fußlängskante</text>
+            </svg>
+        </div>
+    </div>
+</div>
+
+<!-- SCHRITT 5 -->
+<div class="arbeitsschritt">
+    <h2>Arbeitsschritt 5: Anpassung und Zuschnitt des unteren Bretts</h2>
+    <div class="schritt-inhalt">
+        <div class="text-teil">
+            <h3>Schritt 5a – Provisorische Montage und Anzeichnen</h3>
+            <ul>
+                <li>Das untere Brett auf einer Seite im erforderlichen Winkel absägen</li>
+                <li>Das angewinkte Brett provisorisch (mit Klemmen oder Zwingen) am zusammengestellten Werkstück befestigen</li>
+                <li>Die zweite Seite des unteren Bretts an der tatsächlichen Bauteilkante anzeichnen</li>
+            </ul>
+            <h3>Schritt 5b – Endgültiger Zuschnitt</h3>
+            <ul>
+                <li>Das untere Brett nach der Markierung auf der zweiten Seite exakt ablängen</li>
+                <li>Resultat: Das untere Brett passt präzise in die Nuten aller vier Füße</li>
+                <li>Alle Fugen müssen sauber schließen</li>
+            </ul>
+        </div>
+        <div class="skizze">
+            <svg width="280" height="360" viewBox="0 0 280 360">
+                <!-- Titel -->
+                <text x="140" y="20" font-size="14" font-weight="bold" text-anchor="middle" fill="#2c3e50">Unteres Brett – Anpassung und Zuschnitt</text>
+                
+                <!-- Phase 1: Provisorische Montage -->
+                <text x="140" y="50" font-size="11" font-weight="bold" text-anchor="middle" fill="#333">Phase 1: Provisorische Montage (Draufsicht)</text>
+                
+                <!-- Sitzbrett -->
+                <rect x="50" y="60" width="180" height="35" fill="#d4a574" stroke="#2c3e50" stroke-width="1.5"/>
+                
+                <!-- Vier Füße -->
+                <rect x="60" y="70" width="12" height="15" fill="#8b6f47" stroke="#2c3e50" stroke-width="1"/>
+                <rect x="208" y="70" width="12" height="15" fill="#8b6f47" stroke="#2c3e50" stroke-width="1"/>
+                <rect x="60" y="80" width="12" height="15" fill="#8b6f47" stroke="#2c3e50" stroke-width="1" opacity="0.7"/>
+                <rect x="208" y="80" width="12" height="15" fill="#8b6f47" stroke="#2c3e50" stroke-width="1" opacity="0.7"/>
+                
+                <!-- Unteres Brett (angewinkelt) -->
+                <polygon points="65,95 203,95 210,130 58,130" fill="#c9a876" stroke="#2c3e50" stroke-width="2"/>
+                <text x="132" y="116" font-size="9" text-anchor="middle" fill="#333">Unteres Brett</text>
+                
+                <!-- Markierungen -->
+                <circle cx="65" cy="130" r="3" fill="#e74c3c" stroke="#e74c3c" stroke-width="1"/>
+                <circle cx="210" cy="130" r="3" fill="#e74c3c" stroke="#e74c3c" stroke-width="1"/>
+                <text x="65" y="150" font-size="9" text-anchor="middle" fill="#e74c3c" font-weight="bold">Marke 1</text>
+                <text x="210" y="150" font-size="9" text-anchor="middle" fill="#e74c3c" font-weight="bold">Marke 2</text>
+                
+                <!-- Phase 2: Zuschnitt -->
+                <text x="140" y="180" font-size="11" font-weight="bold" text-anchor="middle" fill="#333">Phase 2: Endgültiger Zuschnitt</text>
+                
+                <!-- Brett vorher -->
+                <text x="50" y="210" font-size="10" fill="#555">Vorher:</text>
+                <polygon points="30,220 230,220 245,250 15,250" fill="#c9a876" stroke="#333" stroke-width="1" stroke-dasharray="3,3"/>
+                <line x1="65" y1="220" x2="65" y2="260" stroke="#e74c3c" stroke-width="2" stroke-dasharray="3,3"/>
+                <line x1="210" y1="220" x2="210" y2="260" stroke="#e74c3c" stroke-width="2" stroke-dasharray="3,3"/>
+                <text x="140" y="275" font-size="9" text-anchor="middle" fill="#555">Beide Seiten angewinkelt, ungleich lang</text>
+                
+                <!-- Brett nachher -->
+                <text x="50" y="310" font-size="10" fill="#27ae60" font-weight="bold">Nachher:</text>
+                <polygon points="30,320 230,320 230,350 30,350" fill="#c9a876" stroke="#2c3e50" stroke-width="2"/>
+                <text x="140" y="338" font-size="10" text-anchor="middle" fill="#333" font-weight="bold">Präzise Passung</text>
+            </svg>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
